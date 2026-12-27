@@ -1,0 +1,29 @@
+{
+  "name": "mini-pryxon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file-if-exists=.env src/server.ts",
+    "cli": "tsx --env-file-if-exists=.env src/cli.ts",
+    "test": "tsx --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "demo": "DATA_DIR=ejemplo tsx --env-file-if-exists=.env src/server.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.6",
+    "openai": "^7.82.1",
+    "tsx": "^4.23.16",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}

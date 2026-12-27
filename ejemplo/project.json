@@ -1,0 +1,2542 @@
+{
+  "script": {
+    "title": "El andén",
+    "look": "Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.",
+    "rules": [
+      "Sin texto legible en la carta.",
+      "Sin números legibles en el reloj.",
+      "Elena y Tomás no aparecen en contacto físico."
+    ],
+    "sequence": "La despedida",
+    "timeOfDay": "Amanecer",
+    "stage": {
+      "width": 12,
+      "depth": 45,
+      "description": "Planta de una estación antigua. El andén recorre el eje norte-sur; y aumenta hacia el sur y el fondo. Las vías corren paralelas al andén por su lado este. La marquesina cubre el andén y las columnas de hierro se alinean a lo largo de él. Elena está en (5, 8); el reloj cuelga sobre ella. La maleta queda a sus pies. Tomás está más adelante, en (5, 25). El tren está junto al andén, en las vías, con la locomotora orientada hacia el sur, alejándose hacia el fondo; al inicio se encuentra en (9, 25)."
+    },
+    "entities": [
+      {
+        "id": "elena",
+        "kind": "character",
+        "name": "Elena",
+        "description": "Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.",
+        "fixed": false,
+        "landmark": false,
+        "span": {
+          "x": 0.6,
+          "y": 0.4
+        }
+      },
+      {
+        "id": "tomas",
+        "kind": "character",
+        "name": "Tomás",
+        "description": "Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro.",
+        "fixed": false,
+        "landmark": false,
+        "span": {
+          "x": 0.6,
+          "y": 0.4
+        }
+      },
+      {
+        "id": "maleta",
+        "kind": "prop",
+        "name": "La maleta",
+        "description": "Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.",
+        "fixed": false,
+        "landmark": false,
+        "span": {
+          "x": 0.6,
+          "y": 0.35
+        }
+      },
+      {
+        "id": "carta",
+        "kind": "prop",
+        "name": "La carta",
+        "description": "Sobre cerrado de papel color crema, sin texto legible.",
+        "fixed": false,
+        "landmark": false,
+        "span": {
+          "x": 0.2,
+          "y": 0.02
+        }
+      },
+      {
+        "id": "reloj",
+        "kind": "prop",
+        "name": "El reloj",
+        "description": "Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10.",
+        "fixed": true,
+        "landmark": true,
+        "span": {
+          "x": 1.2,
+          "y": 0.3
+        }
+      },
+      {
+        "id": "tren",
+        "kind": "prop",
+        "name": "El tren",
+        "description": "Locomotora de vapor oscura con sus vagones.",
+        "fixed": false,
+        "landmark": true,
+        "span": {
+          "x": 3,
+          "y": 40
+        }
+      },
+      {
+        "id": "anden",
+        "kind": "location",
+        "name": "Andén",
+        "description": "Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.",
+        "fixed": true,
+        "landmark": true,
+        "span": {
+          "x": 6,
+          "y": 45
+        }
+      }
+    ],
+    "implied": [
+      {
+        "entityId": "elena",
+        "detail": "Lleva guantes.",
+        "shot": 1,
+        "evidence": "las manos enguantadas de ELENA"
+      },
+      {
+        "entityId": "maleta",
+        "detail": "Tiene un bolsillo lateral.",
+        "shot": 1,
+        "evidence": "el bolsillo lateral de la MALETA"
+      }
+    ],
+    "events": [
+      {
+        "shot": 1,
+        "entityId": "anden",
+        "state": "Andén de estación bajo una marquesina, con columnas de hierro.",
+        "hidden": false,
+        "position": {
+          "x": 5,
+          "y": 20
+        },
+        "evidence": "El andén de una estación de tren antigua al amanecer, con columnas de hierro y una marquesina"
+      },
+      {
+        "shot": 1,
+        "entityId": "elena",
+        "state": "De pie en el andén.",
+        "hidden": false,
+        "position": {
+          "x": 5,
+          "y": 8
+        },
+        "evidence": "ELENA, una mujer con un ABRIGO largo GRANATE, está sola de pie"
+      },
+      {
+        "shot": 1,
+        "entityId": "tomas",
+        "state": "De pie más adelante en el andén, fuera de cuadro.",
+        "hidden": true,
+        "position": {
+          "x": 5,
+          "y": 25
+        },
+        "evidence": "Más adelante en el andén, TOMÁS"
+      },
+      {
+        "shot": 1,
+        "entityId": "maleta",
+        "state": "Apoyada en el suelo a los pies de Elena.",
+        "hidden": false,
+        "position": {
+          "x": 5,
+          "y": 8
+        },
+        "evidence": "con una MALETA de cuero MARRÓN a sus pies"
+      },
+      {
+        "shot": 1,
+        "entityId": "carta",
+        "state": null,
+        "hidden": false,
+        "position": {
+          "x": 5,
+          "y": 8
+        },
+        "evidence": "ELENA ... sostiene contra el pecho un SOBRE de papel crema cerrado (la CARTA)"
+      },
+      {
+        "shot": 1,
+        "entityId": "reloj",
+        "state": "Colgado del techo del andén.",
+        "hidden": false,
+        "position": {
+          "x": 5,
+          "y": 8
+        },
+        "evidence": "un gran RELOJ redondo de estación colgado del techo"
+      },
+      {
+        "shot": 1,
+        "entityId": "tren",
+        "state": "Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara.",
+        "hidden": false,
+        "position": {
+          "x": 9,
+          "y": 25
+        },
+        "evidence": "Junto al andén, una locomotora de vapor oscura (el TREN) soltando vapor"
+      },
+      {
+        "shot": 2,
+        "entityId": "elena",
+        "state": "Sostiene la carta contra el pecho y mira a lo largo del andén.",
+        "hidden": false,
+        "position": null,
+        "evidence": "sostiene contra el pecho un SOBRE de papel crema cerrado (la CARTA) y mira a lo largo del andén"
+      },
+      {
+        "shot": 2,
+        "entityId": "carta",
+        "state": "Sostenida contra el pecho de Elena.",
+        "hidden": false,
+        "position": null,
+        "evidence": "ELENA ... sostiene contra el pecho un SOBRE de papel crema cerrado (la CARTA)"
+      },
+      {
+        "shot": 3,
+        "entityId": "tomas",
+        "state": "Se gira para mirar atrás hacia Elena.",
+        "hidden": false,
+        "position": null,
+        "evidence": "TOMÁS ... se gira para mirar atrás hacia ella"
+      },
+      {
+        "shot": 4,
+        "entityId": "elena",
+        "state": "Sus manos enguantadas guardan la carta en el bolsillo lateral de la maleta.",
+        "hidden": false,
+        "position": null,
+        "evidence": "las manos enguantadas de ELENA guardando la CARTA"
+      },
+      {
+        "shot": 4,
+        "entityId": "carta",
+        "state": "A medio introducir en el bolsillo lateral de la maleta, todavía visible.",
+        "hidden": false,
+        "position": null,
+        "evidence": "guardando la CARTA de papel crema en el bolsillo lateral de la MALETA"
+      },
+      {
+        "shot": 4,
+        "entityId": "maleta",
+        "state": "En el suelo, con el bolsillo lateral abierto durante la inserción de la carta.",
+        "hidden": false,
+        "position": null,
+        "evidence": "en el bolsillo lateral de la MALETA"
+      },
+      {
+        "shot": 5,
+        "entityId": "tomas",
+        "state": "De pie más adelante en el andén, fuera de cuadro.",
+        "hidden": true,
+        "position": null,
+        "evidence": "ELENA queda sola en el andén"
+      },
+      {
+        "shot": 5,
+        "entityId": "elena",
+        "state": "De pie sola en el andén.",
+        "hidden": false,
+        "position": null,
+        "evidence": "ELENA queda sola en el andén"
+      },
+      {
+        "shot": 5,
+        "entityId": "maleta",
+        "state": "En el suelo a los pies de Elena.",
+        "hidden": false,
+        "position": null,
+        "evidence": "ELENA queda sola en el andén"
+      },
+      {
+        "shot": 5,
+        "entityId": "tren",
+        "state": "Se aleja hacia el fondo, conservando la locomotora orientada hacia el sur.",
+        "hidden": false,
+        "position": {
+          "x": 9,
+          "y": 34
+        },
+        "evidence": "El TREN de vapor se aleja entre una nube de vapor"
+      },
+      {
+        "shot": 5,
+        "entityId": "carta",
+        "state": "Guardada dentro del bolsillo lateral de la maleta.",
+        "hidden": true,
+        "position": null,
+        "evidence": "guardando la CARTA ... en el bolsillo lateral de la MALETA"
+      }
+    ],
+    "shots": [
+      {
+        "number": 1,
+        "type": "GRAN PLANO GENERAL",
+        "size": "wide",
+        "action": "Elena está de pie en el andén junto a la maleta. El tren está detenido junto al andén y suelta vapor.",
+        "sourceText": "El andén de una estación de tren antigua al amanecer, con columnas de hierro y una marquesina, entre niebla y vapor. Junto al andén, una locomotora de vapor oscura (el TREN) soltando vapor. ELENA, una mujer con un ABRIGO largo GRANATE, está sola de pie con una MALETA de cuero MARRÓN a sus pies.",
+        "light": "Amanecer frío, vapor retroiluminado.",
+        "camera": {
+          "description": "Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena, la maleta y el tren, con el reloj bajo la marquesina.",
+          "overhead": false,
+          "position": {
+            "x": 1,
+            "y": -8
+          },
+          "lookAt": {
+            "x": 6,
+            "y": 10
+          }
+        },
+        "visible": [
+          "anden",
+          "elena",
+          "maleta",
+          "tren",
+          "reloj"
+        ],
+        "gaze": null
+      },
+      {
+        "number": 2,
+        "type": "PLANO MEDIO",
+        "size": "medium",
+        "action": "Elena sostiene la carta contra el pecho y mira a lo largo del andén.",
+        "sourceText": "ELENA, con su ABRIGO GRANATE, sostiene contra el pecho un SOBRE de papel crema cerrado (la CARTA) y mira a lo largo del andén, conteniendo la emoción.",
+        "light": "Amanecer suave sobre la cara de Elena.",
+        "camera": {
+          "description": "Cámara fija a un lado del eje del andén, a distancia de plano medio de Elena.",
+          "overhead": false,
+          "position": {
+            "x": 3,
+            "y": 5.8
+          },
+          "lookAt": {
+            "x": 5,
+            "y": 8
+          }
+        },
+        "visible": [
+          "anden",
+          "elena",
+          "carta"
+        ],
+        "gaze": {
+          "who": "elena",
+          "target": "tomas"
+        }
+      },
+      {
+        "number": 3,
+        "type": "PLANO MEDIO",
+        "size": "medium",
+        "action": "Tomás se gira para mirar atrás hacia Elena.",
+        "sourceText": "Más adelante en el andén, TOMÁS, un hombre con un ABRIGO GRIS oscuro, se gira para mirar atrás hacia ella.",
+        "light": "Amanecer frío, vapor al fondo.",
+        "camera": {
+          "description": "Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.",
+          "overhead": false,
+          "position": {
+            "x": 3,
+            "y": 22.8
+          },
+          "lookAt": {
+            "x": 5,
+            "y": 25
+          }
+        },
+        "visible": [
+          "anden",
+          "tomas",
+          "tren"
+        ],
+        "gaze": {
+          "who": "tomas",
+          "target": "elena"
+        }
+      },
+      {
+        "number": 4,
+        "type": "INSERTO",
+        "size": "close",
+        "action": "Las manos de Elena guardan la carta en el bolsillo lateral de la maleta.",
+        "sourceText": "Primer plano de las manos enguantadas de ELENA guardando la CARTA de papel crema en el bolsillo lateral de la MALETA de cuero MARRÓN.",
+        "light": "Amanecer lateral.",
+        "camera": {
+          "description": "Detalle cenital corto, a menos de un metro del bolsillo lateral de la maleta.",
+          "overhead": true,
+          "position": {
+            "x": 5,
+            "y": 7.2
+          },
+          "lookAt": {
+            "x": 5,
+            "y": 8
+          }
+        },
+        "visible": [
+          "elena",
+          "carta",
+          "maleta"
+        ],
+        "gaze": null
+      },
+      {
+        "number": 5,
+        "type": "GRAN PLANO GENERAL",
+        "size": "wide",
+        "action": "El tren se aleja entre vapor. Elena queda sola en el andén bajo el reloj.",
+        "sourceText": "El TREN de vapor se aleja entre una nube de vapor; ELENA queda sola en el andén, bajo un gran RELOJ redondo de estación colgado del techo (sin números legibles).",
+        "light": "Amanecer y vapor a contraluz.",
+        "camera": {
+          "description": "Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena bajo el reloj y al tren alejándose hacia el fondo.",
+          "overhead": false,
+          "position": {
+            "x": 1,
+            "y": -8
+          },
+          "lookAt": {
+            "x": 7,
+            "y": 18
+          }
+        },
+        "visible": [
+          "anden",
+          "elena",
+          "maleta",
+          "reloj",
+          "tren"
+        ],
+        "gaze": null
+      }
+    ]
+  },
+  "engine": "openai:gpt-image-2.5-sunburst",
+  "refs": {
+    "carta": {
+      "id": "carta",
+      "entityId": "carta",
+      "label": "ficha de La carta",
+      "file": "1999058b75680753.jpg",
+      "fingerprint": "6b79b8fdc394105c",
+      "usd": 0.010725
+    },
+    "maleta": {
+      "id": "maleta",
+      "entityId": "maleta",
+      "label": "ficha de La maleta",
+      "file": "5d5bf585bb3296fb.jpg",
+      "fingerprint": "afc9ad32affab4f4",
+      "usd": 0.01078
+    },
+    "tomas": {
+      "id": "tomas",
+      "entityId": "tomas",
+      "label": "ficha de Tomás",
+      "file": "a40669a597fe11ff.jpg",
+      "fingerprint": "44bf2b62c6010694",
+      "usd": 0.01087
+    },
+    "tren": {
+      "id": "tren",
+      "entityId": "tren",
+      "label": "ficha de El tren",
+      "file": "10ce6460f70be54f.jpg",
+      "fingerprint": "6b0211dd6620eddb",
+      "usd": 0.01073
+    },
+    "elena": {
+      "id": "elena",
+      "entityId": "elena",
+      "label": "ficha de Elena",
+      "file": "fafe7ae9d75628a8.jpg",
+      "fingerprint": "35143dbd1d0ee852",
+      "usd": 0.010945
+    },
+    "reloj": {
+      "id": "reloj",
+      "entityId": "reloj",
+      "label": "ficha de El reloj",
+      "file": "840bc6b6dcec836f.jpg",
+      "fingerprint": "26b256ab55a338f1",
+      "usd": 0.033863000000000004
+    },
+    "anden@S": {
+      "id": "anden@S",
+      "entityId": "anden",
+      "label": "el lugar vacío, Andén, vista S",
+      "file": "8ad0ae9c580df1f0.jpg",
+      "fingerprint": "9a1d0b135aea9d7f",
+      "usd": 0.086235
+    }
+  },
+  "refsApproved": true,
+  "takes": {
+    "1": [
+      {
+        "id": "b287348fe45f251e",
+        "mode": "basic",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "d15ed29ce7e19077.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\nImágenes de referencia: 1, el lugar vacío, Andén, vista S; 2, ficha de Elena; 3, ficha de La maleta; 4, ficha de El tren; 5, ficha de El reloj.\nGRAN PLANO GENERAL. El andén de una estación de tren antigua al amanecer, con columnas de hierro y una marquesina, entre niebla y vapor. Junto al andén, una locomotora de vapor oscura (el TREN) soltando vapor. ELENA, una mujer con un ABRIGO largo GRANATE, está sola de pie con una MALETA de cuero MARRÓN a sus pies.\nCámara: Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena, la maleta y el tren, con el reloj bajo la marquesina.. Luz: Amanecer frío, vapor retroiluminado..",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "5d5bf585bb3296fb.jpg",
+          "10ce6460f70be54f.jpg",
+          "840bc6b6dcec836f.jpg"
+        ],
+        "fingerprint": "9001e9d89c86ab92",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve una mujer de pelo recogido con abrigo largo granate, de espaldas y de perfil."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "La mano visible junto al cuerpo parece llevar un guante oscuro."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «De pie en el andén.»?",
+            "result": "ok",
+            "reason": "Elena está de pie sobre el andén."
+          },
+          {
+            "id": "maleta:ficha",
+            "question": "¿La maleta coincide con su ficha en forma, color y material? (Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.)",
+            "result": "ok",
+            "reason": "Junto a Elena hay una maleta vertical de cuero marrón gastado."
+          },
+          {
+            "id": "maleta:detalle0",
+            "question": "La maleta: ¿se cumple «Tiene un bolsillo lateral.»?",
+            "result": "fallo",
+            "reason": "En la maleta no se aprecia el bolsillo lateral de la referencia."
+          },
+          {
+            "id": "maleta:estado",
+            "question": "La maleta: ¿se cumple el estado «Apoyada en el suelo a los pies de Elena.»?",
+            "result": "ok",
+            "reason": "La maleta está apoyada en el suelo junto a los pies de Elena."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ve una locomotora de vapor oscura unida a varios vagones."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén, con la locomotora orientada hacia el fondo.»?",
+            "result": "fallo",
+            "reason": "La locomotora está en primer plano a la derecha y mira hacia la cámara, mientras los vagones se alejan hacia el fondo."
+          },
+          {
+            "id": "reloj:ficha",
+            "question": "¿El reloj coincide con su ficha en forma, color y material? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10.)",
+            "result": "fallo",
+            "reason": "El reloj es redondo, tiene esfera clara y marcas sin números, pero sus agujas no coinciden con las siete menos diez de la referencia."
+          },
+          {
+            "id": "reloj:estado",
+            "question": "El reloj: ¿se cumple el estado «Colgado del techo del andén.»?",
+            "result": "ok",
+            "reason": "El reloj cuelga bajo la marquesina del andén."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo se ve a Elena; no aparece ninguna otra persona."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "fallo",
+            "reason": "El andén conserva las columnas de hierro y la marquesina, pero el pavimento está mojado y reflectante y se ve un sol bajo entre la niebla."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "ok",
+            "reason": "Elena aparece cerca del centro de la imagen."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La maleta hacia el centro?",
+            "result": "ok",
+            "reason": "La maleta está junto al centro de la imagen, a la derecha de Elena."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El tren hacia el centro?",
+            "result": "ok",
+            "reason": "El tren ocupa la zona central y derecha del encuadre."
+          },
+          {
+            "id": "puesta:3",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El reloj hacia el centro?",
+            "result": "fallo",
+            "reason": "El reloj está en la parte superior izquierda, lejos del centro de la imagen."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Elena está de pie en el andén junto a la maleta. El tren está detenido junto al andén y suelta vapor.?",
+            "result": "ok",
+            "reason": "Elena está de pie junto a la maleta y el tren detenido suelta vapor."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es gran plano general (Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena, la maleta y el tren, con el reloj bajo la marquesina.)?",
+            "result": "ok",
+            "reason": "El plano es muy amplio y muestra a Elena, la maleta, el tren y el reloj bajo la marquesina."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor retroiluminado.?",
+            "result": "ok",
+            "reason": "La escena tiene tonos fríos y vapor retroiluminado, con luz de amanecer visible en el horizonte."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "La esfera del reloj muestra marcas, no números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no hay contacto físico con Tomás."
+          }
+        ],
+        "usd": 0.0716847,
+        "seconds": 30
+      },
+      {
+        "id": "232233c7cb521fd5",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "492525737bc47aa9.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\n\nREFERENCIAS\n- Imagen 1: el lugar vacío, Andén, vista S\n- Imagen 2: ficha de Elena\n- Imagen 3: ficha de La maleta\n- Imagen 4: ficha de El tren\n- Imagen 5: ficha de El reloj\n\nPLANO: GRAN PLANO GENERAL. Cámara: Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena, la maleta y el tren, con el reloj bajo la marquesina..\nACCIÓN: Elena está de pie en el andén junto a la maleta. El tren está detenido junto al andén y suelta vapor.\n\nQUIÉN Y QUÉ SE VE (idéntico a su referencia)\n- Elena: Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino. Lleva guantes. Estado ahora: De pie en el andén..\n- La maleta: Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral. Tiene un bolsillo lateral. Estado ahora: Apoyada en el suelo a los pies de Elena..\n- El tren: Locomotora de vapor oscura con sus vagones. Estado ahora: Detenido junto al andén, con la locomotora orientada hacia el fondo..\n- El reloj: Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10. Colgado del techo del andén. Estado ahora: Colgado del techo del andén..\n\nPUESTA EN ESCENA, desde el punto de vista del espectador\n- Elena hacia el centro\n- La maleta hacia el centro\n- El tren hacia el centro\n- El reloj hacia el centro\n\nLUGAR: Andén. Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido. Mismo tipo de columnas, techo y suelo que su referencia.\n\nLUZ: Amanecer. Amanecer frío, vapor retroiluminado..\n\nNORMAS\n- Las únicas personas son: Elena\n- Sin texto legible en la carta.\n- Sin números legibles en el reloj.\n- Elena y Tomás no aparecen en contacto físico.",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "5d5bf585bb3296fb.jpg",
+          "10ce6460f70be54f.jpg",
+          "840bc6b6dcec836f.jpg"
+        ],
+        "fingerprint": "9073af83302f1003",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve a una mujer de pelo recogido con un abrigo largo granate, de espaldas y mirando hacia el tren."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "La mano visible de Elena lleva un guante oscuro."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «De pie en el andén.»?",
+            "result": "ok",
+            "reason": "Elena está de pie sobre el andén."
+          },
+          {
+            "id": "maleta:ficha",
+            "question": "¿La maleta coincide con su ficha en forma, color y material? (Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.)",
+            "result": "ok",
+            "reason": "Junto a Elena hay una maleta marrón gastada, rígida y con correas y hebillas."
+          },
+          {
+            "id": "maleta:detalle0",
+            "question": "La maleta: ¿se cumple «Tiene un bolsillo lateral.»?",
+            "result": "ok",
+            "reason": "La maleta muestra un bolsillo lateral con cierre."
+          },
+          {
+            "id": "maleta:estado",
+            "question": "La maleta: ¿se cumple el estado «Apoyada en el suelo a los pies de Elena.»?",
+            "result": "ok",
+            "reason": "La maleta está apoyada en el suelo junto a los pies de Elena."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ve una locomotora de vapor oscura con varios vagones."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén, con la locomotora orientada hacia el fondo.»?",
+            "result": "ok",
+            "reason": "El tren está junto al andén y la locomotora queda orientada hacia el fondo de la escena."
+          },
+          {
+            "id": "reloj:ficha",
+            "question": "¿El reloj coincide con su ficha en forma, color y material? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10.)",
+            "result": "ok",
+            "reason": "El reloj redondo tiene esfera crema y rayas sin números; sus agujas indican aproximadamente las siete menos diez."
+          },
+          {
+            "id": "reloj:estado",
+            "question": "El reloj: ¿se cumple el estado «Colgado del techo del andén.»?",
+            "result": "ok",
+            "reason": "El reloj cuelga de la estructura de la marquesina del andén."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo se distingue a Elena; no se ven otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "El andén tiene columnas de hierro, marquesina y pavimento de piedra seco, con niebla y cielo gris azulado."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "ok",
+            "reason": "Elena aparece hacia el centro, algo a la izquierda."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La maleta hacia el centro?",
+            "result": "ok",
+            "reason": "La maleta está cerca del centro, junto a Elena."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El tren hacia el centro?",
+            "result": "ok",
+            "reason": "El tren ocupa el lado derecho y se prolonga hacia el centro de la escena."
+          },
+          {
+            "id": "puesta:3",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El reloj hacia el centro?",
+            "result": "ok",
+            "reason": "El reloj cuelga en la zona superior izquierda, hacia el interior del encuadre."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Elena está de pie en el andén junto a la maleta. El tren está detenido junto al andén y suelta vapor.?",
+            "result": "ok",
+            "reason": "Elena está junto a la maleta mientras el tren detenido suelta vapor."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es gran plano general (Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena, la maleta y el tren, con el reloj bajo la marquesina.)?",
+            "result": "ok",
+            "reason": "El plano es muy amplio e incluye a Elena, la maleta, el tren y el reloj bajo la marquesina."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor retroiluminado.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y el vapor destaca contra el fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "La esfera del reloj muestra rayas, no números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no está en contacto físico con otra persona."
+          }
+        ],
+        "usd": 0.0730717,
+        "seconds": 29
+      },
+      {
+        "id": "54681021f4950306",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "a mano",
+        "file": "05132ae19f2127ff.jpg",
+        "prompt": "La primera imagen es un fotograma ya compuesto. Corrige SOLO esto:\n- El tren está mal montado: la locomotora va en cabeza, al fondo, la más lejana a cámara, y mira al fondo. Todos los vagones van detrás de ella, hacia cámara. En primer término a la derecha solo hay vagones; ninguna locomotora en medio.\n\nConserva exactamente todo lo demás: encuadre, posiciones, rostro, vestuario, lugar, luz y grano.\nReferencias: imagen 2, el lugar vacío, Andén, vista S; imagen 3, ficha de Elena; imagen 4, ficha de La maleta; imagen 5, ficha de El tren; imagen 6, ficha de El reloj.",
+        "refs": [
+          "492525737bc47aa9.jpg",
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "5d5bf585bb3296fb.jpg",
+          "10ce6460f70be54f.jpg",
+          "840bc6b6dcec836f.jpg"
+        ],
+        "fingerprint": "d5817c3be6c111f0",
+        "note": "El tren está mal montado: la locomotora va en cabeza, al fondo, la más lejana a cámara, y mira al fondo. Todos los vagones van detrás de ella, hacia cámara. En primer término a la derecha solo hay vagones; ninguna locomotora en medio.",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve a una mujer de espaldas, con el pelo recogido, abrigo largo granate y botas oscuras."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "La mano visible de Elena lleva un guante oscuro; la otra queda oculta."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «De pie en el andén.»?",
+            "result": "ok",
+            "reason": "Elena está de pie sobre el andén."
+          },
+          {
+            "id": "maleta:ficha",
+            "question": "¿La maleta coincide con su ficha en forma, color y material? (Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.)",
+            "result": "ok",
+            "reason": "Junto a Elena hay una maleta marrón de cuero gastado, con hebillas y aspecto rígido."
+          },
+          {
+            "id": "maleta:detalle0",
+            "question": "La maleta: ¿se cumple «Tiene un bolsillo lateral.»?",
+            "result": "ok",
+            "reason": "Se aprecia un bolsillo lateral en la maleta."
+          },
+          {
+            "id": "maleta:estado",
+            "question": "La maleta: ¿se cumple el estado «Apoyada en el suelo a los pies de Elena.»?",
+            "result": "ok",
+            "reason": "La maleta está apoyada en el suelo junto a los pies de Elena."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "no_visible",
+            "reason": "Se ven varios vagones oscuros de aspecto antiguo, pero no se distingue la locomotora."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara.»?",
+            "result": "no_visible",
+            "reason": "Los vagones se extienden desde el primer plano hacia el fondo entre vapor; la locomotora no se ve."
+          },
+          {
+            "id": "reloj:ficha",
+            "question": "¿El reloj coincide con su ficha en forma, color y material? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10.)",
+            "result": "ok",
+            "reason": "El reloj es grande y redondo, con esfera crema, marcas y agujas que parecen señalar las siete menos diez."
+          },
+          {
+            "id": "reloj:estado",
+            "question": "El reloj: ¿se cumple el estado «Colgado del techo del andén.»?",
+            "result": "ok",
+            "reason": "El reloj cuelga bajo la marquesina del andén."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Se distingue a Elena en el andén y no se aprecian claramente otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "El andén conserva columnas de hierro y marquesina, con pavimento de piedra seco y niebla bajo un cielo gris azulado."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "ok",
+            "reason": "Elena aparece cerca del centro del encuadre, algo a la izquierda."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La maleta hacia el centro?",
+            "result": "ok",
+            "reason": "La maleta está cerca del centro del encuadre, a la derecha de Elena."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Elena está de pie en el andén junto a la maleta. El tren está detenido junto al andén y suelta vapor.?",
+            "result": "ok",
+            "reason": "Elena está junto a la maleta y el tren aparece detenido junto al andén, soltando vapor."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es gran plano general (Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena, la maleta y el tren, con el reloj bajo la marquesina.)?",
+            "result": "ok",
+            "reason": "El plano amplio muestra a Elena, la maleta, el tren y el reloj bajo la marquesina."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor retroiluminado.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y el vapor destaca sobre el fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "La esfera del reloj tiene marcas, pero no números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no hay contacto físico con otra persona."
+          }
+        ],
+        "usd": 0.08327380000000001,
+        "seconds": 26
+      }
+    ],
+    "2": [
+      {
+        "id": "bfa2d2e5c90dc73c",
+        "mode": "basic",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "d07a3348dadcf775.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\nImágenes de referencia: 1, el lugar vacío, Andén, vista S; 2, ficha de Elena; 3, ficha de La carta.\nPLANO MEDIO. ELENA, con su ABRIGO GRANATE, sostiene contra el pecho un SOBRE de papel crema cerrado (la CARTA) y mira a lo largo del andén, conteniendo la emoción.\nCámara: Cámara fija a un lado del eje del andén, a distancia de plano medio de Elena.. Luz: Amanecer suave sobre la cara de Elena..",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "1999058b75680753.jpg"
+        ],
+        "fingerprint": "d98e21363d8679e0",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve una mujer de pelo recogido con abrigo largo granate y cuello alto, de aspecto coincidente con la ficha."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "Lleva guantes oscuros de cuero."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «Sostiene la carta contra el pecho y mira a lo largo del andén.»?",
+            "result": "ok",
+            "reason": "Sostiene un sobre contra el pecho y mira hacia la derecha, a lo largo del andén."
+          },
+          {
+            "id": "carta:ficha",
+            "question": "¿La carta coincide con su ficha en forma, color y material? (Sobre cerrado de papel color crema, sin texto legible.)",
+            "result": "ok",
+            "reason": "Se ve un sobre cerrado color crema, sin texto legible."
+          },
+          {
+            "id": "carta:estado",
+            "question": "La carta: ¿se cumple el estado «Sostenida contra el pecho de Elena.»?",
+            "result": "ok",
+            "reason": "El sobre está sostenido contra el pecho de Elena."
+          },
+          {
+            "id": "reloj:fondo",
+            "question": "¿Se ve El reloj al fondo, aunque sea en parte o entre vapor, y coincide con su ficha? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10. Colgado del techo del andén.) Estado: Colgado del techo del andén.",
+            "result": "ok",
+            "reason": "Hay un reloj redondo de estación colgado bajo la marquesina, con esfera clara y marcas sin números legibles."
+          },
+          {
+            "id": "tren:cerca",
+            "question": "El tren sigue en el lugar (Detenido junto al andén, con la locomotora orientada hacia el fondo.). Si la imagen enseña el sitio donde debería estar, ¿está ahí? Un sitio vacío a la vista es un fallo.",
+            "result": "fallo",
+            "reason": "Las vías junto al andén están visibles y vacías; no se ve ningún tren."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo aparece Elena; no se ven otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "fallo",
+            "reason": "Se ve un andén antiguo con columnas de hierro, marquesina, vías y niebla, pero también un sol visible sobre el horizonte."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "fallo",
+            "reason": "Elena está situada a la izquierda del centro del encuadre."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La carta hacia el centro?",
+            "result": "ok",
+            "reason": "El sobre aparece cerca de la zona central del encuadre."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena mira hacia la derecha del cuadro?",
+            "result": "ok",
+            "reason": "Elena dirige la mirada hacia la derecha del cuadro."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Elena sostiene la carta contra el pecho y mira a lo largo del andén.?",
+            "result": "ok",
+            "reason": "Elena sostiene el sobre contra el pecho y mira a lo largo del andén."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Elena.)?",
+            "result": "ok",
+            "reason": "El plano muestra a Elena aproximadamente de cintura hacia arriba, desde un ángulo lateral al andén."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer suave sobre la cara de Elena.?",
+            "result": "ok",
+            "reason": "La cara de Elena recibe una luz suave de amanecer."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "El sobre no muestra texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "La esfera del reloj muestra marcas, pero no números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no está en contacto físico con otra persona."
+          }
+        ],
+        "usd": 0.045907399999999994,
+        "seconds": 25
+      },
+      {
+        "id": "a5d92fea9d08ab34",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "42239f66c44aa8f7.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\n\nREFERENCIAS\n- Imagen 1: el lugar vacío, Andén, vista S\n- Imagen 2: ficha de Elena\n- Imagen 3: ficha de La carta\n- Imagen 4: ficha de El reloj\n- Imagen 5: ficha de El tren\n- Imagen 6: otro plano ya aprobado de esta secuencia. Úsalo para igualar luz, color, niebla y lugar. NO copies su encuadre\n\nPLANO: PLANO MEDIO. Cámara: Cámara fija a un lado del eje del andén, a distancia de plano medio de Elena..\nACCIÓN: Elena sostiene la carta contra el pecho y mira a lo largo del andén.\n\nQUIÉN Y QUÉ SE VE (idéntico a su referencia)\n- Elena: Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino. Lleva guantes. Estado ahora: Sostiene la carta contra el pecho y mira a lo largo del andén..\n- La carta: Sobre cerrado de papel color crema, sin texto legible. Estado ahora: Sostenida contra el pecho de Elena..\n\nAL FONDO: el guion no lo cita aquí, pero sigue en su sitio y la cámara lo encuadra\n- El reloj: Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10. Colgado del techo del andén. Estado ahora: Colgado del techo del andén..\n\nSIGUE EN EL LUGAR: si el fondo enseña su sitio, tiene que verse ahí\n- El tren: Locomotora de vapor oscura con sus vagones. Estado ahora: Detenido junto al andén, con la locomotora orientada hacia el fondo.\n\nPUESTA EN ESCENA, desde el punto de vista del espectador\n- Elena hacia el centro\n- La carta hacia el centro\n- Elena mira hacia la derecha del cuadro\n\nLUGAR: Andén. Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido. Mismo tipo de columnas, techo y suelo que su referencia. La cámara está 16 m más allá que en esa vista: es OTRO TRAMO del mismo lugar, así que no repitas su composición ni sus objetos concretos.\n\nLUZ: Amanecer. Amanecer suave sobre la cara de Elena..\n\nNORMAS\n- Las únicas personas son: Elena\n- Sin texto legible en la carta.\n- Sin números legibles en el reloj.\n- Elena y Tomás no aparecen en contacto físico.",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "1999058b75680753.jpg",
+          "840bc6b6dcec836f.jpg",
+          "10ce6460f70be54f.jpg",
+          "492525737bc47aa9.jpg"
+        ],
+        "fingerprint": "3b221125989cea5e",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve una mujer de pelo recogido con abrigo largo granate y cuello alto oscuro."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "Elena lleva guantes oscuros de cuero."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «Sostiene la carta contra el pecho y mira a lo largo del andén.»?",
+            "result": "ok",
+            "reason": "Elena sostiene un sobre contra el pecho y mira hacia la derecha, a lo largo del andén."
+          },
+          {
+            "id": "carta:ficha",
+            "question": "¿La carta coincide con su ficha en forma, color y material? (Sobre cerrado de papel color crema, sin texto legible.)",
+            "result": "ok",
+            "reason": "Se ve un sobre cerrado color crema, sin texto legible."
+          },
+          {
+            "id": "carta:estado",
+            "question": "La carta: ¿se cumple el estado «Sostenida contra el pecho de Elena.»?",
+            "result": "ok",
+            "reason": "El sobre está sostenido contra el pecho de Elena."
+          },
+          {
+            "id": "reloj:fondo",
+            "question": "¿Se ve El reloj al fondo, aunque sea en parte o entre vapor, y coincide con su ficha? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10. Colgado del techo del andén.) Estado: Colgado del techo del andén.",
+            "result": "ok",
+            "reason": "Hay un gran reloj redondo de esfera crema colgado de la marquesina, con marcas en vez de números y agujas cerca de las siete menos diez."
+          },
+          {
+            "id": "tren:fondo",
+            "question": "¿Se ve El tren al fondo, aunque sea en parte o entre vapor, y coincide con su ficha? (Locomotora de vapor oscura con sus vagones.) Estado: Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara.",
+            "result": "fallo",
+            "reason": "Se ve una locomotora de vapor oscura en primer término a la derecha, con los vagones extendiéndose hacia el fondo a la izquierda."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo se ve a Elena; no aparecen otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "El andén tiene columnas de hierro, marquesina y pavimento de piedra seco y mate, bajo un cielo gris azulado con niebla y vapor."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "ok",
+            "reason": "Elena aparece cerca del centro del encuadre, ligeramente hacia la izquierda."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La carta hacia el centro?",
+            "result": "ok",
+            "reason": "El sobre está aproximadamente en la zona central del encuadre."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena mira hacia la derecha del cuadro?",
+            "result": "ok",
+            "reason": "Elena mira hacia la derecha del cuadro."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Elena sostiene la carta contra el pecho y mira a lo largo del andén.?",
+            "result": "ok",
+            "reason": "Elena sostiene el sobre contra el pecho mientras mira a lo largo del andén."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Elena.)?",
+            "result": "ok",
+            "reason": "El encuadre muestra a Elena desde la cabeza hasta los muslos, con la estación y el tren alrededor."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer suave sobre la cara de Elena.?",
+            "result": "ok",
+            "reason": "La luz es suave y de amanecer, con el rostro de Elena iluminado tenuemente."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "El sobre no muestra texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "La esfera del reloj tiene marcas, pero no números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no hay contacto físico con Tomás."
+          }
+        ],
+        "usd": 0.08572379999999999,
+        "seconds": 28
+      },
+      {
+        "id": "e08979784eb25c49",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "actualizado",
+        "file": "0e3a8877bcecb7c2.jpg",
+        "prompt": "La primera imagen es un fotograma ya compuesto. Corrige SOLO esto:\n- ¿Se ve El tren al fondo, aunque sea en parte o entre vapor, y coincide con su ficha? (Locomotora de vapor oscura con sus vagones.) Estado: Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara. Ahora mismo: Se ve una locomotora de vapor oscura en primer término a la derecha, con los vagones extendiéndose hacia el fondo a la izquierda.\n\nConserva exactamente todo lo demás: encuadre, posiciones, rostro, vestuario, lugar, luz y grano.\nReferencias: imagen 2, el lugar vacío, Andén, vista S; imagen 3, ficha de Elena; imagen 4, ficha de La carta; imagen 5, ficha de El reloj; imagen 6, ficha de El tren.",
+        "refs": [
+          "42239f66c44aa8f7.jpg",
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "1999058b75680753.jpg",
+          "840bc6b6dcec836f.jpg",
+          "10ce6460f70be54f.jpg"
+        ],
+        "fingerprint": "3b221125989cea5e",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve a una mujer de pelo recogido con abrigo largo granate y cuello alto oscuro, similar a la mujer de la ficha."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "Elena lleva guantes oscuros de cuero."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «Sostiene la carta contra el pecho y mira a lo largo del andén.»?",
+            "result": "ok",
+            "reason": "Sostiene un sobre contra el pecho y mira hacia la derecha, a lo largo del andén."
+          },
+          {
+            "id": "carta:ficha",
+            "question": "¿La carta coincide con su ficha en forma, color y material? (Sobre cerrado de papel color crema, sin texto legible.)",
+            "result": "ok",
+            "reason": "Se ve un sobre cerrado de color crema, sin texto visible."
+          },
+          {
+            "id": "carta:estado",
+            "question": "La carta: ¿se cumple el estado «Sostenida contra el pecho de Elena.»?",
+            "result": "ok",
+            "reason": "El sobre está sostenido contra el pecho de Elena."
+          },
+          {
+            "id": "reloj:fondo",
+            "question": "¿Se ve El reloj al fondo, aunque sea en parte o entre vapor, y coincide con su ficha? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10. Colgado del techo del andén.) Estado: Colgado del techo del andén.",
+            "result": "ok",
+            "reason": "Se ve un gran reloj redondo colgado bajo la marquesina, con esfera crema, marcas sin números y agujas apuntando aproximadamente a las siete menos diez."
+          },
+          {
+            "id": "tren:fondo",
+            "question": "¿Se ve El tren al fondo, aunque sea en parte o entre vapor, y coincide con su ficha? (Locomotora de vapor oscura con sus vagones.) Estado: Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara.",
+            "result": "ok",
+            "reason": "Se ve un tren oscuro entre el vapor, con vagones junto al andén y la locomotora más al fondo."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo se distingue a Elena en la escena."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "El andén tiene columnas de hierro, marquesina, pavimento de piedra y niebla; el suelo se ve seco y mate bajo un cielo gris azulado."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "ok",
+            "reason": "Elena aparece cerca del centro del encuadre."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La carta hacia el centro?",
+            "result": "ok",
+            "reason": "La carta queda aproximadamente hacia el centro del encuadre, sostenida delante del torso de Elena."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena mira hacia la derecha del cuadro?",
+            "result": "ok",
+            "reason": "Elena mira hacia la derecha del cuadro."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Elena sostiene la carta contra el pecho y mira a lo largo del andén.?",
+            "result": "ok",
+            "reason": "Elena sostiene la carta contra el pecho y mira a lo largo del andén."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Elena.)?",
+            "result": "ok",
+            "reason": "El plano muestra a Elena aproximadamente de cintura hacia arriba, con la cámara situada a un lado del andén."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer suave sobre la cara de Elena.?",
+            "result": "ok",
+            "reason": "La escena tiene luz suave de amanecer, que ilumina el rostro de Elena."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "El sobre no tiene texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "El reloj muestra marcas en lugar de números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no hay contacto físico con Tomás."
+          }
+        ],
+        "usd": 0.0812035,
+        "seconds": 21
+      }
+    ],
+    "3": [
+      {
+        "id": "7251d0d967b56fa7",
+        "mode": "basic",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "2a0f0b2557224f52.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\nImágenes de referencia: 1, el lugar vacío, Andén, vista S; 2, ficha de Tomás; 3, ficha de El tren.\nPLANO MEDIO. Más adelante en el andén, TOMÁS, un hombre con un ABRIGO GRIS oscuro, se gira para mirar atrás hacia ella.\nCámara: Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.. Luz: Amanecer frío, vapor al fondo..",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "a40669a597fe11ff.jpg",
+          "10ce6460f70be54f.jpg"
+        ],
+        "fingerprint": "8d78314dff8caa9c",
+        "verdicts": [
+          {
+            "id": "tomas:ficha",
+            "question": "¿Tomás es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro.)",
+            "result": "ok",
+            "reason": "Se ve a un hombre de pelo corto y oscuro con un abrigo gris oscuro, de aspecto coincidente con la ficha."
+          },
+          {
+            "id": "tomas:estado",
+            "question": "Tomás: ¿se cumple el estado «Se gira para mirar atrás hacia Elena.»?",
+            "result": "ok",
+            "reason": "Tomás está girado y mira por encima del hombro hacia atrás."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ve una locomotora de vapor oscura con varios vagones de aspecto metálico."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén, con la locomotora orientada hacia el fondo.»?",
+            "result": "ok",
+            "reason": "El tren está junto al andén y la locomotora apunta hacia la izquierda, siguiendo la vía hacia el fondo."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "fallo",
+            "reason": "Hay un reloj grande y visible bajo la marquesina, en la parte superior izquierda."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Tomás?",
+            "result": "ok",
+            "reason": "Solo se distingue a Tomás; no se ven otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "Se ve un andén antiguo con columnas de hierro, marquesina, niebla y cielo gris azulado; el pavimento parece seco y sin charcos evidentes."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás hacia el centro?",
+            "result": "ok",
+            "reason": "Tomás aparece en la zona central-izquierda del encuadre, cerca del centro."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El tren hacia el centro?",
+            "result": "ok",
+            "reason": "El tren ocupa el lado derecho y se extiende hacia la zona central del encuadre."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás mira hacia la izquierda del cuadro?",
+            "result": "fallo",
+            "reason": "Tomás mira hacia la derecha del cuadro, no hacia la izquierda."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Tomás se gira para mirar atrás hacia Elena.?",
+            "result": "ok",
+            "reason": "Tomás está girado y mira hacia atrás por encima del hombro; no se ve a Elena."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)?",
+            "result": "ok",
+            "reason": "La cámara muestra a Tomás aproximadamente de medio cuerpo, con Elena fuera de cuadro."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor al fondo.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y vapor al fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No aparece ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "El reloj muestra marcas y agujas, pero no números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Tomás aparece solo y no está en contacto físico con Elena."
+          }
+        ],
+        "usd": 0.045875,
+        "seconds": 25
+      },
+      {
+        "id": "2ff615003a67c465",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "25c5c5bc5258813f.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\n\nREFERENCIAS\n- Imagen 1: el lugar vacío, Andén, vista S\n- Imagen 2: ficha de Tomás\n- Imagen 3: ficha de El tren\n- Imagen 4: otro plano ya aprobado de esta secuencia. Úsalo para igualar luz, color, niebla y lugar. NO copies su encuadre\n\nPLANO: PLANO MEDIO. Cámara: Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro..\nACCIÓN: Tomás se gira para mirar atrás hacia Elena.\n\nQUIÉN Y QUÉ SE VE (idéntico a su referencia)\n- Tomás: Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro. Estado ahora: Se gira para mirar atrás hacia Elena..\n- El tren: Locomotora de vapor oscura con sus vagones. Estado ahora: Detenido junto al andén, con la locomotora orientada hacia el fondo..\n\nNO DEBE VERSE (está en otro tramo del lugar): El reloj\n\nPUESTA EN ESCENA, desde el punto de vista del espectador\n- Tomás hacia el centro\n- El tren hacia el centro\n- Tomás mira hacia la izquierda del cuadro\n\nLUGAR: Andén. Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido. Mismo tipo de columnas, techo y suelo que su referencia. La cámara está 33 m más allá que en esa vista: es OTRO TRAMO del mismo lugar, así que no repitas su composición ni sus objetos concretos.\n\nLUZ: Amanecer. Amanecer frío, vapor al fondo..\n\nNORMAS\n- Las únicas personas son: Tomás\n- Sin texto legible en la carta.\n- Sin números legibles en el reloj.\n- Elena y Tomás no aparecen en contacto físico.",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "a40669a597fe11ff.jpg",
+          "10ce6460f70be54f.jpg",
+          "492525737bc47aa9.jpg"
+        ],
+        "fingerprint": "ea60c544613808df",
+        "verdicts": [
+          {
+            "id": "tomas:ficha",
+            "question": "¿Tomás es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro.)",
+            "result": "ok",
+            "reason": "Se ve a un hombre de pelo corto, con abrigo gris oscuro, de aspecto coincidente con Tomás en su ficha."
+          },
+          {
+            "id": "tomas:estado",
+            "question": "Tomás: ¿se cumple el estado «Se gira para mirar atrás hacia Elena.»?",
+            "result": "ok",
+            "reason": "Tomás tiene el cuerpo girado y vuelve la cabeza para mirar hacia atrás."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ve una locomotora de vapor oscura con varios vagones, de forma y aspecto coincidentes con la ficha."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén, con la locomotora orientada hacia el fondo.»?",
+            "result": "fallo",
+            "reason": "El tren está junto al andén, pero la locomotora queda orientada hacia el primer plano y no hacia el fondo."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "ok",
+            "reason": "No se ve ningún reloj en el encuadre."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Tomás?",
+            "result": "ok",
+            "reason": "Solo se ve a Tomás; no aparecen otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "Se ven columnas de hierro, una marquesina y pavimento de piedra seco y mate, con niebla y cielo gris azulado de amanecer."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás hacia el centro?",
+            "result": "ok",
+            "reason": "Tomás aparece cerca del centro del encuadre, ligeramente a la izquierda."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El tren hacia el centro?",
+            "result": "ok",
+            "reason": "El tren ocupa el lado derecho y se prolonga hacia el centro del encuadre."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás mira hacia la izquierda del cuadro?",
+            "result": "ok",
+            "reason": "Tomás vuelve la mirada hacia la izquierda del cuadro."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Tomás se gira para mirar atrás hacia Elena.?",
+            "result": "ok",
+            "reason": "Tomás está girado y mira hacia atrás; Elena no aparece en el encuadre."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)?",
+            "result": "fallo",
+            "reason": "El plano es amplio: se ve a Tomás desde la cabeza hasta parte de las piernas, junto con gran parte del andén y el tren."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor al fondo.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y vapor en el fondo y junto al tren."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "No se ve ningún reloj ni números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Solo aparece Tomás y no se ve contacto físico con Elena."
+          }
+        ],
+        "usd": 0.0580745,
+        "seconds": 27
+      },
+      {
+        "id": "480a83efd5d62f84",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "corregido",
+        "file": "017bedefebeac90d.jpg",
+        "prompt": "La primera imagen es un fotograma ya compuesto. Corrige SOLO esto:\n- El tren: ¿se cumple el estado «Detenido junto al andén, con la locomotora orientada hacia el fondo.»? Ahora mismo: El tren está junto al andén, pero la locomotora queda orientada hacia el primer plano y no hacia el fondo.\n- ¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)? Ahora mismo: El plano es amplio: se ve a Tomás desde la cabeza hasta parte de las piernas, junto con gran parte del andén y el tren.\n\nConserva exactamente todo lo demás: encuadre, posiciones, rostro, vestuario, lugar, luz y grano.\nReferencias: imagen 2, el lugar vacío, Andén, vista S; imagen 3, ficha de Tomás; imagen 4, ficha de El tren.",
+        "refs": [
+          "25c5c5bc5258813f.jpg",
+          "8ad0ae9c580df1f0.jpg",
+          "a40669a597fe11ff.jpg",
+          "10ce6460f70be54f.jpg"
+        ],
+        "fingerprint": "ea60c544613808df",
+        "verdicts": [
+          {
+            "id": "tomas:ficha",
+            "question": "¿Tomás es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro.)",
+            "result": "ok",
+            "reason": "Se ve a un hombre de pelo corto con un abrigo gris oscuro, de aspecto coincidente con Tomás en la ficha."
+          },
+          {
+            "id": "tomas:estado",
+            "question": "Tomás: ¿se cumple el estado «Se gira para mirar atrás hacia Elena.»?",
+            "result": "ok",
+            "reason": "Tomás tiene el cuerpo de espaldas y la cabeza girada para mirar hacia atrás."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "A la derecha se ve un tren oscuro con vagones de aspecto antiguo, aunque la locomotora no queda visible con claridad."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén, con la locomotora orientada hacia el fondo.»?",
+            "result": "no_visible",
+            "reason": "El tren está junto al andén y sus vagones se prolongan hacia el fondo, pero no se ve la locomotora para confirmar hacia dónde está orientada."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj en el encuadre."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Tomás?",
+            "result": "ok",
+            "reason": "Solo se ve a Tomás; no aparece ninguna otra persona."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "fallo",
+            "reason": "Se ven columnas de hierro, marquesina y niebla en un andén antiguo, pero el pavimento parece húmedo y refleja la luz."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás hacia el centro?",
+            "result": "ok",
+            "reason": "Tomás aparece cerca del centro del encuadre, ligeramente a la izquierda."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El tren hacia el centro?",
+            "result": "ok",
+            "reason": "El tren ocupa el lado derecho y sus vagones se extienden hacia el centro del fondo."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás mira hacia la izquierda del cuadro?",
+            "result": "fallo",
+            "reason": "Tomás mira aproximadamente hacia la cámara y hacia la derecha del cuadro, no hacia la izquierda."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Tomás se gira para mirar atrás hacia Elena.?",
+            "result": "ok",
+            "reason": "Tomás está girado y mira hacia atrás por encima del hombro; Elena no aparece en el encuadre."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)?",
+            "result": "ok",
+            "reason": "La toma muestra a Tomás aproximadamente de cintura para arriba desde un lado del andén, y Elena queda fuera de cuadro."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor al fondo.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y vapor o niebla al fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj ni números legibles en el encuadre."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Tomás aparece solo y no está en contacto físico con Elena ni con otra persona."
+          }
+        ],
+        "usd": 0.056332,
+        "seconds": 23
+      },
+      {
+        "id": "fcba2267fa7a63d9",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "corregido",
+        "file": "11ae0c5590b415e6.jpg",
+        "prompt": "La primera imagen es un fotograma ya compuesto. Corrige SOLO esto:\n- El tren: ¿se cumple el estado «Detenido junto al andén, con la locomotora orientada hacia el fondo.»? Ahora mismo: El tren está junto al andén, pero la locomotora queda orientada hacia el primer plano y no hacia el fondo.\n- ¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)? Ahora mismo: El plano es amplio: se ve a Tomás desde la cabeza hasta parte de las piernas, junto con gran parte del andén y el tren.\n\nConserva exactamente todo lo demás: encuadre, posiciones, rostro, vestuario, lugar, luz y grano.\nReferencias: imagen 2, el lugar vacío, Andén, vista S; imagen 3, ficha de Tomás; imagen 4, ficha de El tren.",
+        "refs": [
+          "25c5c5bc5258813f.jpg",
+          "8ad0ae9c580df1f0.jpg",
+          "a40669a597fe11ff.jpg",
+          "10ce6460f70be54f.jpg"
+        ],
+        "fingerprint": "39e7396e737ef18f",
+        "verdicts": [
+          {
+            "id": "tomas:ficha",
+            "question": "¿Tomás es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro.)",
+            "result": "ok",
+            "reason": "Se ve a un hombre de pelo corto con un abrigo gris oscuro, de aspecto coincidente con Tomás en la ficha."
+          },
+          {
+            "id": "tomas:estado",
+            "question": "Tomás: ¿se cumple el estado «Se gira para mirar atrás hacia Elena.»?",
+            "result": "ok",
+            "reason": "Tomás tiene el cuerpo orientado hacia el tren y vuelve la cabeza para mirar atrás."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ven vagones oscuros de aspecto antiguo junto al andén; la locomotora no aparece en el encuadre."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara.»?",
+            "result": "no_visible",
+            "reason": "Los vagones se prolongan hacia el fondo, pero la locomotora no es visible para comprobar su posición y orientación."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "ok",
+            "reason": "No se ve ningún reloj en el encuadre."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Tomás?",
+            "result": "ok",
+            "reason": "Solo se ve a Tomás; no aparecen otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "Se ve un andén antiguo con columnas de hierro, marquesina, pavimento de piedra y niebla bajo un cielo gris azulado."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás hacia el centro?",
+            "result": "ok",
+            "reason": "Tomás aparece cerca del centro, algo hacia la izquierda del encuadre."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás mira hacia la izquierda del cuadro?",
+            "result": "ok",
+            "reason": "Tomás dirige la mirada hacia la izquierda del cuadro."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Tomás se gira para mirar atrás hacia Elena.?",
+            "result": "ok",
+            "reason": "Tomás vuelve la cabeza para mirar atrás; Elena no aparece en el encuadre."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)?",
+            "result": "fallo",
+            "reason": "El plano muestra a Tomás desde la cabeza hasta la parte alta de los muslos, con Elena fuera de cuadro."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor al fondo.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y vapor al fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj ni números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Tomás está solo y no tiene contacto físico con Elena."
+          }
+        ],
+        "usd": 0.05820430000000001,
+        "seconds": 27
+      },
+      {
+        "id": "9982abe8673a3777",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "actualizado",
+        "file": "c723f88e8be1c2fb.jpg",
+        "prompt": "La primera imagen es un fotograma ya compuesto. Corrige SOLO esto:\n- ¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)? Ahora mismo: El plano muestra a Tomás desde la cabeza hasta la parte alta de los muslos, con Elena fuera de cuadro.\n\nConserva exactamente todo lo demás: encuadre, posiciones, rostro, vestuario, lugar, luz y grano.\nReferencias: imagen 2, el lugar vacío, Andén, vista S; imagen 3, ficha de Tomás; imagen 4, ficha de El tren.",
+        "refs": [
+          "11ae0c5590b415e6.jpg",
+          "8ad0ae9c580df1f0.jpg",
+          "a40669a597fe11ff.jpg",
+          "10ce6460f70be54f.jpg"
+        ],
+        "fingerprint": "39e7396e737ef18f",
+        "verdicts": [
+          {
+            "id": "tomas:ficha",
+            "question": "¿Tomás es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro.)",
+            "result": "ok",
+            "reason": "Se ve a un hombre de pelo corto con abrigo gris oscuro, parecido al de la ficha."
+          },
+          {
+            "id": "tomas:estado",
+            "question": "Tomás: ¿se cumple el estado «Se gira para mirar atrás hacia Elena.»?",
+            "result": "ok",
+            "reason": "Tomás tiene el cuerpo girado y vuelve la cabeza para mirar hacia atrás."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ven vagones antiguos oscuros con ventanas y estructura de aspecto metálico y madera."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara.»?",
+            "result": "no_visible",
+            "reason": "Los vagones se prolongan desde el primer plano hacia el fondo entre la niebla, pero no se ve la locomotora."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj en el encuadre."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Tomás?",
+            "result": "ok",
+            "reason": "Solo se ve a Tomás; no hay otras personas visibles."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "Se ve un andén antiguo con columnas de hierro, marquesina y niebla; el pavimento de piedra parece seco y mate bajo un cielo gris azulado."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás hacia el centro?",
+            "result": "ok",
+            "reason": "Tomás está algo a la izquierda del centro del encuadre."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás mira hacia la izquierda del cuadro?",
+            "result": "fallo",
+            "reason": "Tomás mira aproximadamente hacia la cámara, no hacia la izquierda del cuadro."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Tomás se gira para mirar atrás hacia Elena.?",
+            "result": "ok",
+            "reason": "Tomás tiene el cuerpo orientado hacia otro lado y gira la cabeza para mirar atrás."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)?",
+            "result": "ok",
+            "reason": "El plano muestra a Tomás aproximadamente de cintura para arriba y no incluye a Elena."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor al fondo.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y vapor al fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj ni números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena no aparece y Tomás no está en contacto físico con otra persona."
+          }
+        ],
+        "usd": 0.056639300000000004,
+        "seconds": 30
+      },
+      {
+        "id": "300d05588cf97bd3",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "a mano",
+        "file": "ccb79ef3aead6048.jpg",
+        "prompt": "La primera imagen es un fotograma ya compuesto. Corrige SOLO esto:\n- Tomás gira la cabeza hacia la IZQUIERDA del cuadro, por encima del hombro: perfil de tres cuartos con la nariz apuntando al borde izquierdo de la imagen y los ojos mirando fuera de campo por la izquierda, nunca a cámara. Encuadre de cintura para arriba.\n\nConserva exactamente todo lo demás: encuadre, posiciones, rostro, vestuario, lugar, luz y grano.\nReferencias: imagen 2, el lugar vacío, Andén, vista S; imagen 3, ficha de Tomás; imagen 4, ficha de El tren.",
+        "refs": [
+          "c723f88e8be1c2fb.jpg",
+          "8ad0ae9c580df1f0.jpg",
+          "a40669a597fe11ff.jpg",
+          "10ce6460f70be54f.jpg"
+        ],
+        "fingerprint": "39e7396e737ef18f",
+        "note": "Tomás gira la cabeza hacia la IZQUIERDA del cuadro, por encima del hombro: perfil de tres cuartos con la nariz apuntando al borde izquierdo de la imagen y los ojos mirando fuera de campo por la izquierda, nunca a cámara. Encuadre de cintura para arriba.",
+        "verdicts": [
+          {
+            "id": "tomas:ficha",
+            "question": "¿Tomás es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Hombre de unos 35 años, pelo corto. Lleva un abrigo gris oscuro.)",
+            "result": "ok",
+            "reason": "Se ve a un hombre de pelo corto y oscuro, con barba incipiente y un abrigo gris oscuro, como en la ficha."
+          },
+          {
+            "id": "tomas:estado",
+            "question": "Tomás: ¿se cumple el estado «Se gira para mirar atrás hacia Elena.»?",
+            "result": "ok",
+            "reason": "Tomás tiene el cuerpo girado y mira por encima del hombro hacia la izquierda del cuadro."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ven vagones antiguos oscuros junto al andén; la locomotora no aparece en el encuadre."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Detenido junto al andén. La locomotora va en cabeza, al fondo, y mira al fondo; todos los vagones van detrás de ella, hacia cámara.»?",
+            "result": "no_visible",
+            "reason": "Los vagones se extienden desde el fondo hacia la cámara, pero la locomotora no se ve para confirmar dónde está ni hacia dónde mira."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj en el encuadre."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Tomás?",
+            "result": "ok",
+            "reason": "Solo se ve a Tomás; no hay otras personas visibles."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "Se ve un andén antiguo con columnas de hierro, marquesina, pavimento de piedra y niebla; el cielo es gris azulado y el suelo no muestra charcos ni reflejos claros."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás hacia el centro?",
+            "result": "fallo",
+            "reason": "Tomás aparece en la zona centro-izquierda, no hacia el centro del encuadre."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Tomás mira hacia la izquierda del cuadro?",
+            "result": "ok",
+            "reason": "Tomás mira hacia la izquierda del cuadro."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Tomás se gira para mirar atrás hacia Elena.?",
+            "result": "ok",
+            "reason": "Tomás está girado y mira hacia atrás por encima del hombro."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es plano medio (Cámara fija a un lado del eje del andén, a distancia de plano medio de Tomás; Elena queda fuera de cuadro.)?",
+            "result": "fallo",
+            "reason": "Tomás aparece desde la cabeza hasta los muslos, con bastante espacio del andén y el tren alrededor."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer frío, vapor al fondo.?",
+            "result": "ok",
+            "reason": "La escena tiene luz fría de amanecer y vapor al fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "No se ve ningún reloj ni números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Tomás aparece solo y no está en contacto físico con Elena."
+          }
+        ],
+        "usd": 0.0562553,
+        "seconds": 25
+      }
+    ],
+    "4": [
+      {
+        "id": "4c32c674b86d9b70",
+        "mode": "basic",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "22765f5253dc45eb.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\nImágenes de referencia: 1, ficha de Elena; 2, ficha de La carta; 3, ficha de La maleta.\nINSERTO. Primer plano de las manos enguantadas de ELENA guardando la CARTA de papel crema en el bolsillo lateral de la MALETA de cuero MARRÓN.\nCámara: Detalle cenital corto, a menos de un metro del bolsillo lateral de la maleta.. Luz: Amanecer lateral..",
+        "refs": [
+          "fafe7ae9d75628a8.jpg",
+          "1999058b75680753.jpg",
+          "5d5bf585bb3296fb.jpg"
+        ],
+        "fingerprint": "2098887ce03320a9",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "no_visible",
+            "reason": "Se ven las mangas de un abrigo granate y unas manos enguantadas, pero no el rostro de la mujer."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "Las manos que manipulan el sobre llevan guantes de cuero oscuros."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «Sus manos enguantadas guardan la carta en el bolsillo lateral de la maleta.»?",
+            "result": "ok",
+            "reason": "Las manos enguantadas están introduciendo el sobre en el bolsillo lateral de la maleta."
+          },
+          {
+            "id": "carta:ficha",
+            "question": "¿La carta coincide con su ficha en forma, color y material? (Sobre cerrado de papel color crema, sin texto legible.)",
+            "result": "ok",
+            "reason": "Se ve un sobre cerrado de papel color crema, sin texto legible."
+          },
+          {
+            "id": "carta:estado",
+            "question": "La carta: ¿se cumple el estado «A medio introducir en el bolsillo lateral de la maleta, todavía visible.»?",
+            "result": "ok",
+            "reason": "El sobre está parcialmente introducido en el bolsillo y sigue visible."
+          },
+          {
+            "id": "maleta:ficha",
+            "question": "¿La maleta coincide con su ficha en forma, color y material? (Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.)",
+            "result": "ok",
+            "reason": "Aparece una maleta de cuero marrón gastado con correas, hebillas y un bolsillo lateral."
+          },
+          {
+            "id": "maleta:detalle0",
+            "question": "La maleta: ¿se cumple «Tiene un bolsillo lateral.»?",
+            "result": "ok",
+            "reason": "La maleta tiene un bolsillo lateral en el que se está metiendo el sobre."
+          },
+          {
+            "id": "maleta:estado",
+            "question": "La maleta: ¿se cumple el estado «En el suelo, con el bolsillo lateral abierto durante la inserción de la carta.»?",
+            "result": "ok",
+            "reason": "La maleta está apoyada en el suelo y el bolsillo lateral está abierto mientras se introduce el sobre."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "ok",
+            "reason": "No se ve ningún reloj en el encuadre."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo se ven los brazos y las manos enguantadas de una persona; no aparecen otras personas."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Las manos de Elena guardan la carta en el bolsillo lateral de la maleta.?",
+            "result": "ok",
+            "reason": "Unas manos enguantadas introducen un sobre en el bolsillo lateral de la maleta."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es inserto (Detalle cenital corto, a menos de un metro del bolsillo lateral de la maleta.)?",
+            "result": "ok",
+            "reason": "El plano es un detalle cercano de las manos, el sobre y el bolsillo lateral de la maleta."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer lateral.?",
+            "result": "ok",
+            "reason": "La escena tiene una luz cálida y lateral, como de amanecer."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "El sobre no muestra texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj ni números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Solo se ven las manos de una persona realizando la acción; no aparece Tomás ni contacto con otra persona."
+          }
+        ],
+        "usd": 0.0474795,
+        "seconds": 19
+      },
+      {
+        "id": "ef44fd3460fafb84",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "cee33664d6d5e368.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\n\nREFERENCIAS\n- Imagen 1: ficha de Elena\n- Imagen 2: ficha de La carta\n- Imagen 3: ficha de La maleta\n\nPLANO: INSERTO. Cámara: Detalle cenital corto, a menos de un metro del bolsillo lateral de la maleta..\nACCIÓN: Las manos de Elena guardan la carta en el bolsillo lateral de la maleta.\n\nQUIÉN Y QUÉ SE VE (idéntico a su referencia)\n- Elena: Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino. Lleva guantes. Estado ahora: Sus manos enguantadas guardan la carta en el bolsillo lateral de la maleta..\n- La carta: Sobre cerrado de papel color crema, sin texto legible. Estado ahora: A medio introducir en el bolsillo lateral de la maleta, todavía visible..\n- La maleta: Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral. Tiene un bolsillo lateral. Estado ahora: En el suelo, con el bolsillo lateral abierto durante la inserción de la carta..\n\nNO DEBE VERSE (está en otro tramo del lugar): El reloj\n\nLUGAR: Andén. Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido. Cámara en picado vertical, mirando recto hacia el suelo: detrás de los objetos solo se ve el pavimento. Sin horizonte ni cielo.\n\nLUZ: Amanecer. Amanecer lateral..\n\nNORMAS\n- Las únicas personas son: Elena\n- Sin texto legible en la carta.\n- Sin números legibles en el reloj.\n- Elena y Tomás no aparecen en contacto físico.",
+        "refs": [
+          "fafe7ae9d75628a8.jpg",
+          "1999058b75680753.jpg",
+          "5d5bf585bb3296fb.jpg"
+        ],
+        "fingerprint": "90416d3ef668189a",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "no_visible",
+            "reason": "Solo se ven los brazos de una persona con mangas granate y guantes, sin rostro visible."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "La persona lleva guantes de cuero oscuros."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «Sus manos enguantadas guardan la carta en el bolsillo lateral de la maleta.»?",
+            "result": "ok",
+            "reason": "Las manos enguantadas están introduciendo un sobre en el bolsillo lateral abierto de la maleta."
+          },
+          {
+            "id": "carta:ficha",
+            "question": "¿La carta coincide con su ficha en forma, color y material? (Sobre cerrado de papel color crema, sin texto legible.)",
+            "result": "ok",
+            "reason": "Se ve un sobre cerrado de papel color crema, sin texto legible."
+          },
+          {
+            "id": "carta:estado",
+            "question": "La carta: ¿se cumple el estado «A medio introducir en el bolsillo lateral de la maleta, todavía visible.»?",
+            "result": "ok",
+            "reason": "El sobre está parcialmente introducido en el bolsillo lateral y sigue visible."
+          },
+          {
+            "id": "maleta:ficha",
+            "question": "¿La maleta coincide con su ficha en forma, color y material? (Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.)",
+            "result": "ok",
+            "reason": "Se ve una maleta de cuero marrón gastado con hebillas y un bolsillo lateral."
+          },
+          {
+            "id": "maleta:detalle0",
+            "question": "La maleta: ¿se cumple «Tiene un bolsillo lateral.»?",
+            "result": "ok",
+            "reason": "La maleta tiene un bolsillo lateral."
+          },
+          {
+            "id": "maleta:estado",
+            "question": "La maleta: ¿se cumple el estado «En el suelo, con el bolsillo lateral abierto durante la inserción de la carta.»?",
+            "result": "ok",
+            "reason": "La maleta está en el suelo y su bolsillo lateral está abierto mientras se introduce el sobre."
+          },
+          {
+            "id": "reloj:fuera",
+            "question": "El reloj queda en otro tramo del lugar. ¿Es cierto que NO aparece?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj en el encuadre."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo se ven los brazos de una persona y no hay nadie más en el encuadre."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: Las manos de Elena guardan la carta en el bolsillo lateral de la maleta.?",
+            "result": "ok",
+            "reason": "Unas manos introducen un sobre en el bolsillo lateral de la maleta."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es inserto (Detalle cenital corto, a menos de un metro del bolsillo lateral de la maleta.)?",
+            "result": "ok",
+            "reason": "El plano es un detalle cenital cercano del bolsillo de la maleta y las manos."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer lateral.?",
+            "result": "no_visible",
+            "reason": "La escena tiene luz exterior suave, pero el encuadre no permite determinar si es de amanecer."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "El sobre no muestra texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "No aparece ningún reloj ni números legibles de reloj."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "No se ve a Tomás ni hay contacto físico entre personas."
+          }
+        ],
+        "usd": 0.0488725,
+        "seconds": 18
+      }
+    ],
+    "5": [
+      {
+        "id": "b9222358de6a0df5",
+        "mode": "basic",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "18512a570e6565d2.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\nImágenes de referencia: 1, el lugar vacío, Andén, vista S; 2, ficha de Elena; 3, ficha de La maleta; 4, ficha de El reloj; 5, ficha de El tren.\nGRAN PLANO GENERAL. El TREN de vapor se aleja entre una nube de vapor; ELENA queda sola en el andén, bajo un gran RELOJ redondo de estación colgado del techo (sin números legibles).\nCámara: Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena bajo el reloj y al tren alejándose hacia el fondo.. Luz: Amanecer y vapor a contraluz..",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "5d5bf585bb3296fb.jpg",
+          "840bc6b6dcec836f.jpg",
+          "10ce6460f70be54f.jpg"
+        ],
+        "fingerprint": "a8e63dd5a66664b9",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve a una mujer de espaldas, con el pelo recogido y un abrigo largo granate, similar al de la ficha."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "La mano visible de Elena parece llevar un guante oscuro."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «De pie sola en el andén.»?",
+            "result": "ok",
+            "reason": "Elena está de pie sola en el andén."
+          },
+          {
+            "id": "maleta:ficha",
+            "question": "¿La maleta coincide con su ficha en forma, color y material? (Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.)",
+            "result": "ok",
+            "reason": "Junto a Elena hay una maleta de cuero marrón gastado, con correas y hebillas."
+          },
+          {
+            "id": "maleta:detalle0",
+            "question": "La maleta: ¿se cumple «Tiene un bolsillo lateral.»?",
+            "result": "no_visible",
+            "reason": "Se ve principalmente la cara ancha de la maleta y no queda expuesto con claridad el bolsillo lateral."
+          },
+          {
+            "id": "maleta:estado",
+            "question": "La maleta: ¿se cumple el estado «En el suelo a los pies de Elena.»?",
+            "result": "ok",
+            "reason": "La maleta está en el suelo junto a los pies de Elena."
+          },
+          {
+            "id": "reloj:ficha",
+            "question": "¿El reloj coincide con su ficha en forma, color y material? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10.)",
+            "result": "ok",
+            "reason": "Hay un reloj grande y redondo con esfera crema y marcas en vez de números; las agujas parecen señalar cerca de las siete menos diez."
+          },
+          {
+            "id": "reloj:estado",
+            "question": "El reloj: ¿se cumple el estado «Colgado del techo del andén.»?",
+            "result": "ok",
+            "reason": "El reloj cuelga bajo la marquesina del andén."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ve un tren de vapor oscuro con varios vagones."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Se aleja hacia el fondo, conservando la locomotora orientada hacia el sur.»?",
+            "result": "ok",
+            "reason": "El tren se aleja hacia el fondo, con el extremo trasero visible y la locomotora hacia la profundidad."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Solo se distingue a Elena; no se ven otras personas."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "fallo",
+            "reason": "La estación conserva las columnas de hierro y la marquesina, pero el pavimento está mojado y refleja la luz, y el cielo muestra un amanecer cálido con el sol visible."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "ok",
+            "reason": "Elena aparece en la zona central-izquierda del encuadre, hacia el centro de la escena."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La maleta hacia el centro?",
+            "result": "ok",
+            "reason": "La maleta está junto a Elena, en la zona central-izquierda del encuadre."
+          },
+          {
+            "id": "puesta:2",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El reloj hacia el centro?",
+            "result": "ok",
+            "reason": "El reloj aparece en la zona central-izquierda, bajo la marquesina."
+          },
+          {
+            "id": "puesta:3",
+            "question": "¿Se cumple en la imagen, visto por el espectador: El tren hacia el centro?",
+            "result": "ok",
+            "reason": "El tren ocupa la zona central-derecha y se extiende hacia el fondo."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: El tren se aleja entre vapor. Elena queda sola en el andén bajo el reloj.?",
+            "result": "ok",
+            "reason": "El tren se aleja entre vapor mientras Elena permanece sola bajo el reloj."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es gran plano general (Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena bajo el reloj y al tren alejándose hacia el fondo.)?",
+            "result": "ok",
+            "reason": "El plano es amplio y muestra a Elena bajo el reloj y al tren alejándose hacia el fondo."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer y vapor a contraluz.?",
+            "result": "ok",
+            "reason": "La luz cálida del amanecer atraviesa el vapor a contraluz."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "La esfera del reloj muestra marcas, pero no números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no hay nadie en contacto físico con ella."
+          }
+        ],
+        "usd": 0.07132329999999999,
+        "seconds": 31
+      },
+      {
+        "id": "c12af9826e4c18a7",
+        "mode": "full",
+        "engine": "openai:gpt-image-2.5-sunburst",
+        "kind": "generado",
+        "file": "5f115e8bb584d62f.jpg",
+        "prompt": "Fotograma de cine fotorrealista, 16:9. Drama íntimo y atmosférico, fotorrealista y sobrio. Amanecer frío con luz motivada y vapor retroiluminado; materiales mate y composiciones estables, con un sujeto claro por plano.\n\nREFERENCIAS\n- Imagen 1: el lugar vacío, Andén, vista S\n- Imagen 2: ficha de Elena\n- Imagen 3: ficha de La maleta\n- Imagen 4: ficha de El reloj\n- Imagen 5: ficha de El tren\n- Imagen 6: otro plano ya aprobado de esta secuencia. Úsalo para igualar luz, color, niebla y lugar. La cámara está en el MISMO sitio: repite su encuadre y cambia solo lo que ha pasado desde entonces\n\nPLANO: GRAN PLANO GENERAL. Cámara: Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena bajo el reloj y al tren alejándose hacia el fondo..\nACCIÓN: El tren se aleja entre vapor. Elena queda sola en el andén bajo el reloj.\n\nQUIÉN Y QUÉ SE VE (idéntico a su referencia)\n- Elena: Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino. Lleva guantes. Estado ahora: De pie sola en el andén..\n- La maleta: Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral. Tiene un bolsillo lateral. Estado ahora: En el suelo a los pies de Elena..\n- El reloj: Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10. Colgado del techo del andén. Estado ahora: Colgado del techo del andén..\n- El tren: Locomotora de vapor oscura con sus vagones. Estado ahora: Se aleja hacia el fondo, conservando la locomotora orientada hacia el sur..\n\nPUESTA EN ESCENA, desde el punto de vista del espectador\n- Elena hacia el centro\n- La maleta hacia el centro\n- El reloj hacia el centro\n- El tren hacia el centro\n\nLUGAR: Andén. Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido. Mismo tipo de columnas, techo y suelo que su referencia.\n\nLUZ: Amanecer. Amanecer y vapor a contraluz..\n\nNORMAS\n- Las únicas personas son: Elena\n- Sin texto legible en la carta.\n- Sin números legibles en el reloj.\n- Elena y Tomás no aparecen en contacto físico.",
+        "refs": [
+          "8ad0ae9c580df1f0.jpg",
+          "fafe7ae9d75628a8.jpg",
+          "5d5bf585bb3296fb.jpg",
+          "840bc6b6dcec836f.jpg",
+          "10ce6460f70be54f.jpg",
+          "492525737bc47aa9.jpg"
+        ],
+        "fingerprint": "8de827e365a78313",
+        "verdicts": [
+          {
+            "id": "elena:ficha",
+            "question": "¿Elena es la misma persona que en su ficha y lleva la misma ropa y del mismo color? (Mujer de unos 30 años, pelo recogido y mirada serena y triste. Lleva un abrigo largo granate, rojo vino.)",
+            "result": "ok",
+            "reason": "Se ve a una mujer de espaldas con el pelo recogido y un abrigo largo granate."
+          },
+          {
+            "id": "elena:detalle0",
+            "question": "Elena: ¿se cumple «Lleva guantes.»?",
+            "result": "ok",
+            "reason": "Lleva guantes oscuros en las manos."
+          },
+          {
+            "id": "elena:estado",
+            "question": "Elena: ¿se cumple el estado «De pie sola en el andén.»?",
+            "result": "ok",
+            "reason": "Está de pie sola en el andén."
+          },
+          {
+            "id": "maleta:ficha",
+            "question": "¿La maleta coincide con su ficha en forma, color y material? (Maleta de cuero marrón gastado, con hebillas y un bolsillo lateral.)",
+            "result": "ok",
+            "reason": "Hay una maleta de cuero marrón gastado junto a ella."
+          },
+          {
+            "id": "maleta:detalle0",
+            "question": "La maleta: ¿se cumple «Tiene un bolsillo lateral.»?",
+            "result": "ok",
+            "reason": "La maleta muestra un bolsillo lateral con hebilla."
+          },
+          {
+            "id": "maleta:estado",
+            "question": "La maleta: ¿se cumple el estado «En el suelo a los pies de Elena.»?",
+            "result": "ok",
+            "reason": "La maleta está en el suelo a los pies de Elena."
+          },
+          {
+            "id": "reloj:ficha",
+            "question": "¿El reloj coincide con su ficha en forma, color y material? (Gran reloj redondo de estación con esfera crema y rayas en lugar de números. Las agujas marcan las siete menos diez: la corta apunta casi al 7 y la larga, al 10.)",
+            "result": "ok",
+            "reason": "Se ve un gran reloj redondo de esfera crema con marcas, sin números legibles, y agujas cerca de las siete menos diez."
+          },
+          {
+            "id": "reloj:estado",
+            "question": "El reloj: ¿se cumple el estado «Colgado del techo del andén.»?",
+            "result": "ok",
+            "reason": "El reloj está colgado bajo la marquesina del andén."
+          },
+          {
+            "id": "tren:ficha",
+            "question": "¿El tren coincide con su ficha en forma, color y material? (Locomotora de vapor oscura con sus vagones.)",
+            "result": "ok",
+            "reason": "Se ve un tren oscuro de vagones antiguos entre humo y vapor; la locomotora no se distingue con claridad."
+          },
+          {
+            "id": "tren:estado",
+            "question": "El tren: ¿se cumple el estado «Se aleja hacia el fondo, conservando la locomotora orientada hacia el sur.»?",
+            "result": "ok",
+            "reason": "El tren se aleja hacia el fondo y se ve el extremo trasero de un vagón."
+          },
+          {
+            "id": "personas",
+            "question": "¿Las únicas personas son Elena?",
+            "result": "ok",
+            "reason": "Elena es la única persona visible."
+          },
+          {
+            "id": "lugar",
+            "question": "¿El lugar es el mismo que en su vista de referencia (arquitectura, columnas, techo, distribución) y cumple su descripción? (Andén de una estación de tren antigua, con columnas de hierro y marquesina; entre niebla y vapor. Pavimento de piedra seco y mate, sin charcos ni reflejos. Cielo gris azulado: el sol aún no ha salido.)",
+            "result": "ok",
+            "reason": "El andén tiene columnas de hierro, marquesina y pavimento de piedra seco y mate; hay niebla bajo un cielo gris azulado."
+          },
+          {
+            "id": "puesta:0",
+            "question": "¿Se cumple en la imagen, visto por el espectador: Elena hacia el centro?",
+            "result": "ok",
+            "reason": "Elena aparece cerca del centro de la imagen, bajo la marquesina."
+          },
+          {
+            "id": "puesta:1",
+            "question": "¿Se cumple en la imagen, visto por el espectador: La maleta hacia el centro?",
+            "result": "ok",
+            "reason": "La maleta está junto a Elena, hacia el centro de la imagen."
+          },
+          {
+            "id": "accion",
+            "question": "¿Se ve esta acción: El tren se aleja entre vapor. Elena queda sola en el andén bajo el reloj.?",
+            "result": "ok",
+            "reason": "El tren se aleja entre vapor mientras Elena permanece sola bajo el reloj."
+          },
+          {
+            "id": "encuadre",
+            "question": "¿El encuadre es gran plano general (Cámara fija, muy amplia, desde el extremo oeste del andén; encuadra a Elena bajo el reloj y al tren alejándose hacia el fondo.)?",
+            "result": "ok",
+            "reason": "El plano es muy amplio y muestra a Elena, el reloj y el tren alejándose al fondo."
+          },
+          {
+            "id": "luz",
+            "question": "¿La luz es la de amanecer: Amanecer y vapor a contraluz.?",
+            "result": "ok",
+            "reason": "La escena tiene luz tenue de amanecer y el vapor contrasta con el fondo."
+          },
+          {
+            "id": "norma0",
+            "question": "¿Se respeta: Sin texto legible en la carta.?",
+            "result": "ok",
+            "reason": "No se ve ninguna carta ni texto legible."
+          },
+          {
+            "id": "norma1",
+            "question": "¿Se respeta: Sin números legibles en el reloj.?",
+            "result": "ok",
+            "reason": "La esfera del reloj solo muestra marcas, sin números legibles."
+          },
+          {
+            "id": "norma2",
+            "question": "¿Se respeta: Elena y Tomás no aparecen en contacto físico.?",
+            "result": "ok",
+            "reason": "Elena aparece sola y no está en contacto físico con nadie."
+          }
+        ],
+        "usd": 0.0853213,
+        "seconds": 24
+      }
+    ]
+  },
+  "selected": {
+    "basic": {
+      "1": "b287348fe45f251e",
+      "2": "bfa2d2e5c90dc73c",
+      "3": "7251d0d967b56fa7",
+      "4": "4c32c674b86d9b70",
+      "5": "b9222358de6a0df5"
+    },
+    "full": {
+      "1": "54681021f4950306",
+      "2": "e08979784eb25c49",
+      "3": "300d05588cf97bd3",
+      "4": "ef44fd3460fafb84",
+      "5": "c12af9826e4c18a7"
+    }
+  },
+  "textUsd": 0.0061704
+}
