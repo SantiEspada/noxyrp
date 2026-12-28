@@ -6,7 +6,7 @@ Convierte un guion técnico en PDF en un storyboard con continuidad visual, lóg
 
 *Arriba: método directo (solo fichas y texto del guion). Abajo: Mini Pryxon con libro de continuidad, planta 2D y revisor automático. Mismas fichas y mismo motor.*
 
-Entregables incluidos: [storyboard en PDF](entrega/storyboard.pdf) · [vídeo demo](entrega/demo.mp4)
+Entregables incluidos: [storyboard en PDF](entrega/storyboard.pdf) · [vídeo demo (Google Drive)](https://drive.google.com/file/d/160raHozd8dWJTvHewibAnECkcSyRHZUm/view?usp=sharing)
 
 ---
 
@@ -26,7 +26,7 @@ cp .env.example .env  # añade OPENAI_API_KEY, GEMINI_API_KEY o ambas
 npm start             # http://localhost:3000 (sube cualquiera de los PDF de guion/)
 ```
 
-Guiones incluidos en `guion/` para probar distintos estilos: [el-anden.pdf](guion/el-anden.pdf) (fotorrealista), [la-taza.pdf](guion/la-taza.pdf) (acuarela), [la-gasolinera.pdf](guion/la-gasolinera.pdf) (thriller nocturno) y [domingo-productivo.pdf](guion/domingo-productivo.pdf) (animación *cel-shaded* lofi).
+Guiones propios incluidos en `guion/` para probar distintos estilos: [la-gasolinera.pdf](guion/la-gasolinera.pdf) (thriller nocturno fotorrealista) y [domingo-productivo.pdf](guion/domingo-productivo.pdf) (animación *cel-shaded* lofi).
 
 Otros comandos útiles:
 
@@ -111,11 +111,11 @@ Comparación de una tirada del método directo (Opción A) frente a Mini Pryxon 
 | Tren detenido | Falta en el plano 2 y gira entre planos | Presente y orientado en el mismo sentido |
 | Luz y pavimento | Sol visible y suelo mojado en varios planos | Amanecer frío y pavimento seco |
 
-También se probó sin intervención manual sobre *El andén* y sobre un segundo guion en acuarela ([guion/la-taza.pdf](guion/la-taza.pdf)) con Nano Banana 3 para verificar que ninguna regla está acoplada al guion de la estación:
+También se probó sin intervención manual sobre *El andén* y sobre un segundo guion de thriller nocturno ([guion/la-gasolinera.pdf](guion/la-gasolinera.pdf)) con Nano Banana 3 (0 avisos de continuidad en los 5 planos) para verificar que ninguna regla está acoplada al guion de la estación:
 
 ![El andén sin intervención manual](entrega/anden-sin-retoques.jpg)
 
-![La taza en acuarela con Nano Banana 3](entrega/taza-sin-retoques.jpg)
+![La gasolinera sin intervención manual con Nano Banana 3](entrega/gasolinera-sin-retoques.jpg)
 
 ---
 
