@@ -23,13 +23,15 @@ Para generar proyectos nuevos o editar/animar planos con tus claves:
 
 ```bash
 cp .env.example .env  # añade OPENAI_API_KEY, GEMINI_API_KEY o ambas
-npm start             # http://localhost:3000 (sube guion/el-anden.pdf o guion/la-taza.pdf)
+npm start             # http://localhost:3000 (sube cualquiera de los PDF de guion/)
 ```
+
+Guiones incluidos en `guion/` para probar distintos estilos: [el-anden.pdf](guion/el-anden.pdf) (fotorrealista), [la-taza.pdf](guion/la-taza.pdf) (acuarela), [la-gasolinera.pdf](guion/la-gasolinera.pdf) (thriller nocturno) y [domingo-productivo.pdf](guion/domingo-productivo.pdf) (animación *cel-shaded* lofi).
 
 Otros comandos útiles:
 
 ```bash
-npm test              # 31 pruebas unitarias (continuidad, geometría, reparación, caché y costes)
+npm test              # 32 pruebas unitarias (continuidad, geometría, reparación, caché y costes)
 npm run check         # comprobación estricta de tipos (backend + frontend React)
 npm run cli -- status # CLI para automatizar ingesta, fichas, planos, vídeo y animática
 ```
@@ -92,7 +94,7 @@ PDF ─ ingest ─> guion + planta ─ continuity + staging ─> hechos por plan
 ### Decisiones técnicas clave
 
 - **Modelos intercambiables:** `ImageModel` y `VideoModel` definen contratos mínimos en `src/models/types.ts`. En *Ajustes* se eligen por separado imagen, vídeo, lector, revisor y supervisor, con un botón de **familia cruzada** (p. ej. generación OpenAI + revisión Gemini) para reducir puntos ciegos compartidos.
-- **GPT 2.5 Sunburst por defecto:** coincide con la portada del guion y con el motor mostrado en la demo de Pryxon; incluye también adaptadores para **Gemini 3 Pro**, **Nano Banana 3** y **Gemini Omni 1.2 Flash** (vídeo).
+- **GPT 2.5 Sunburst por defecto:** coincide con la portada del guion y con el motor mostrado en la demo de Pryxon; incluye también adaptadores para **GPT 2.6 Sunburst**, **Gemini 3 Pro**, **Nano Banana 3** y **Gemini Omni 1.2 Flash** (vídeo).
 - **SQLite integrado de Node + caché local:** varios proyectos, ajustes y caché de generación sin servicios externos ni Docker. Las claves viven exclusivamente en `.env`.
 - **Sin LoRA por personaje:** para una secuencia de 4–6 planos, las hojas multivista mantienen la identidad en segundos y permiten cambios de vestuario al instante sin reentrenar.
 
@@ -109,7 +111,7 @@ Comparación de una tirada del método directo (Opción A) frente a Mini Pryxon 
 | Tren detenido | Falta en el plano 2 y gira entre planos | Presente y orientado en el mismo sentido |
 | Luz y pavimento | Sol visible y suelo mojado en varios planos | Amanecer frío y pavimento seco |
 
-También se probó sin intervención manual sobre *El andén* y sobre un segundo guion en acuarela ([guion/la-taza.pdf](file:///Users/santi/dev/noxyrp/guion/la-taza.pdf)) con Nano Banana 3 para verificar que ninguna regla está acoplada al guion de la estación:
+También se probó sin intervención manual sobre *El andén* y sobre un segundo guion en acuarela ([guion/la-taza.pdf](guion/la-taza.pdf)) con Nano Banana 3 para verificar que ninguna regla está acoplada al guion de la estación:
 
 ![El andén sin intervención manual](entrega/anden-sin-retoques.jpg)
 
