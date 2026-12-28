@@ -1,29 +1,40 @@
 {
   "name": "mini-pryxon",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "vite build --config web/vite.config.ts",
+    "dev:web": "vite --config web/vite.config.ts",
+    "prestart": "npm run build",
     "start": "tsx --env-file-if-exists=.env src/server.ts",
+    "predemo": "npm run build",
+    "demo": "DATA_DIR=ejemplo tsx --env-file-if-exists=.env src/server.ts",
     "cli": "tsx --env-file-if-exists=.env src/cli.ts",
     "test": "tsx --test test/*.test.ts",
-    "check": "tsc --noEmit",
-    "demo": "DATA_DIR=ejemplo tsx --env-file-if-exists=.env src/server.ts"
+    "check": "tsc --noEmit && tsc -p web/tsconfig.json --noEmit"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.13"
   },
   "dependencies": {
     "@google/genai": "^3.12.0",
     "@hono/node-server": "^2.2.0",
     "hono": "^5.0.6",
+    "lucide-react": "^1.47.0",
     "openai": "^7.82.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
     "tsx": "^4.23.16",
     "unpdf": "^3.1.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
-    "typescript": "^7.1.2"
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.0.1"
   }
 }

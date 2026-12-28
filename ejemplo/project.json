@@ -425,7 +425,8 @@
         ],
         "gaze": null
       }
-    ]
+    ],
+    "style": "fotorrealista"
   },
   "engine": "openai:gpt-image-2.5-sunburst",
   "refs": {
@@ -503,7 +504,7 @@
           "10ce6460f70be54f.jpg",
           "840bc6b6dcec836f.jpg"
         ],
-        "fingerprint": "9001e9d89c86ab92",
+        "fingerprint": "a82c5f0eea51a430",
         "verdicts": [
           {
             "id": "elena:ficha",
@@ -808,7 +809,7 @@
           "10ce6460f70be54f.jpg",
           "840bc6b6dcec836f.jpg"
         ],
-        "fingerprint": "d5817c3be6c111f0",
+        "fingerprint": "d83a5e9205017738",
         "note": "El tren está mal montado: la locomotora va en cabeza, al fondo, la más lejana a cámara, y mira al fondo. Todos los vagones van detrás de ella, hacia cámara. En primer término a la derecha solo hay vagones; ninguna locomotora en medio.",
         "verdicts": [
           {
@@ -949,7 +950,7 @@
           "fafe7ae9d75628a8.jpg",
           "1999058b75680753.jpg"
         ],
-        "fingerprint": "d98e21363d8679e0",
+        "fingerprint": "c611a41beb18a645",
         "verdicts": [
           {
             "id": "elena:ficha",
@@ -1207,7 +1208,7 @@
           "840bc6b6dcec836f.jpg",
           "10ce6460f70be54f.jpg"
         ],
-        "fingerprint": "3b221125989cea5e",
+        "fingerprint": "818a4ee53bd03362",
         "verdicts": [
           {
             "id": "elena:ficha",
@@ -1335,7 +1336,7 @@
           "a40669a597fe11ff.jpg",
           "10ce6460f70be54f.jpg"
         ],
-        "fingerprint": "8d78314dff8caa9c",
+        "fingerprint": "af76ad0264599baf",
         "verdicts": [
           {
             "id": "tomas:ficha",
@@ -1898,7 +1899,7 @@
           "a40669a597fe11ff.jpg",
           "10ce6460f70be54f.jpg"
         ],
-        "fingerprint": "39e7396e737ef18f",
+        "fingerprint": "b434d0b0aaffd6f8",
         "note": "Tomás gira la cabeza hacia la IZQUIERDA del cuadro, por encima del hombro: perfil de tres cuartos con la nariz apuntando al borde izquierdo de la imagen y los ojos mirando fuera de campo por la izquierda, nunca a cámara. Encuadre de cintura para arriba.",
         "verdicts": [
           {
@@ -2009,7 +2010,7 @@
           "1999058b75680753.jpg",
           "5d5bf585bb3296fb.jpg"
         ],
-        "fingerprint": "2098887ce03320a9",
+        "fingerprint": "770cea8ef5a7ec61",
         "verdicts": [
           {
             "id": "elena:ficha",
@@ -2123,7 +2124,7 @@
           "1999058b75680753.jpg",
           "5d5bf585bb3296fb.jpg"
         ],
-        "fingerprint": "90416d3ef668189a",
+        "fingerprint": "748d76af41b5a06a",
         "verdicts": [
           {
             "id": "elena:ficha",
@@ -2241,7 +2242,7 @@
           "840bc6b6dcec836f.jpg",
           "10ce6460f70be54f.jpg"
         ],
-        "fingerprint": "a8e63dd5a66664b9",
+        "fingerprint": "f4c95305c900464d",
         "verdicts": [
           {
             "id": "elena:ficha",
@@ -2394,7 +2395,7 @@
           "10ce6460f70be54f.jpg",
           "492525737bc47aa9.jpg"
         ],
-        "fingerprint": "8de827e365a78313",
+        "fingerprint": "1b3221ba80a4e821",
         "verdicts": [
           {
             "id": "elena:ficha",
